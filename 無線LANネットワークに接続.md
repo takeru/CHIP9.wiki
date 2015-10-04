@@ -83,3 +83,19 @@ wlan1     Link encap:Ethernet  HWaddr 8E:18:D9:F0:A7:38
 ```
 
 
+
+Macから
+```
+% ssh root@192.168.0.11
+root@192.168.0.11's password:
+
+# ls -la
+total 12
+drwx------    2 root     root           512 Jan  1 00:01 .
+drwxr-xr-x   19 root     root          1440 Oct  2  2015 ..
+-rw-------    1 root     root           255 Jan  1 00:17 .ash_history
+-rw-r--r--    1 root     root             0 Oct  2  2015 .bash_history
+-rw-r--r--    1 root     root           175 Oct  2  2015 .bash_logout
+-rw-r--r--    1 root     root            78 Oct  2  2015 .bash_profile
+-rw-r--r--    1 root     root             0 Jan  1 00:01 log.txt
+```
