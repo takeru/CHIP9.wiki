@@ -5,12 +5,6 @@ Rubyでやってみる。
 
 https://nextthingco.zendesk.com/hc/en-us/articles/210864097
 
-![make_nconfig_1](images/make_nconfig_1.png)
-
-![make_nconfig_2](images/make_nconfig_2.png)
-
-![make_nconfig_3](images/make_nconfig_3.png)
-
 ```
 cd CHIP-SDK
 vagrant up
@@ -20,6 +14,12 @@ cd ~/CHIP-buildroot
 make chip_defconfig
 make nconfig
 ```
+
+![make_nconfig_1](images/make_nconfig_1.png)
+
+![make_nconfig_2](images/make_nconfig_2.png)
+
+![make_nconfig_3](images/make_nconfig_3.png)
 
 ```
 time make
