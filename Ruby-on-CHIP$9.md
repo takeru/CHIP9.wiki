@@ -1,3 +1,10 @@
+https://youtu.be/fTjpjsMHZ1w
+[![Ruby CHIP$9 LED](http://img.youtube.com/vi/fTjpjsMHZ1w/0.jpg)](http://www.youtube.com/watch?v=fTjpjsMHZ1w)
+
+
+
+# CHIPにRubyをインストール
+
 https://bbs.nextthing.co/t/python-on-c-h-i-p/524/9
 Pythonでのやりかた。
 
@@ -33,6 +40,10 @@ user	49m41.280s
 sys	4m48.024s
 vagrant@vagrant-ubuntu-trusty-32:~/CHIP-buildroot$
 ```
+VirtualBoxの設定でコア数とメモリを増やしておけばよかったかもしれない。
+
+
+
 
 
 ```
@@ -130,5 +141,33 @@ ruby 2.2.2p95 (2015-04-13 revision 50295) [arm-linux-gnueabihf]
 real	1m 4.03s
 user	1m 4.01s
 sys	0m 0.03s
+```
+
+# LEDを点滅させる
+
+https://youtu.be/fTjpjsMHZ1w
+[![Ruby CHIP$9 LED](http://img.youtube.com/vi/fTjpjsMHZ1w/0.jpg)](http://www.youtube.com/watch?v=fTjpjsMHZ1w)
+
+
+```
+ruby -e '
+def echo(s,file)
+  puts "write #{s} to #{file}"
+  open(file,"w"){|f| f.write(s) }  
+end
+
+Dir.chdir("/sys/class/gpio/") do
+  echo "408","export"
+  echo "out", "gpio408/direction"
+  10.times do
+    echo "0", "gpio408/value"
+    sleep 1.0
+    echo "1", "gpio408/value"
+    sleep 1.0
+  end
+  echo "in", "gpio408/direction"
+  echo "408", "unexport"
+end
+'
 ```
 
