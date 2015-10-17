@@ -109,3 +109,26 @@ ruby 2.2.2p95 (2015-04-13 revision 50295) [arm-linux-gnueabihf]
 # ruby -e 'puts "Hello Ruby on CHIP9!!"'
 Hello Ruby on CHIP9!!
 ```
+
+```
+# time ruby -v -e '
+> def tak(x, y, z)
+>   if x <= y then
+>     z
+>   else
+>     tak(tak(x-1, y, z), tak(y-1, z, x), tak(z-1, x, y))
+>   end
+> end
+>
+> start = Time.now
+> puts tak(20, 10, 0)
+> puts Time.now - start
+> '
+ruby 2.2.2p95 (2015-04-13 revision 50295) [arm-linux-gnueabihf]
+1
+63.963882799
+real	1m 4.03s
+user	1m 4.01s
+sys	0m 0.03s
+```
+
