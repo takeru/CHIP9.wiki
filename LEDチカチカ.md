@@ -1,3 +1,9 @@
+
+https://youtu.be/mFKsiouutcA
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/mFKsiouutcA?rel=0" frameborder="0" allowfullscreen></iframe>
+
+
 # 調査
 
 https://bbs.nextthing.co/t/compile-hello-world/583/10
