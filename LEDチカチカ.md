@@ -1,8 +1,8 @@
-
 https://youtu.be/mFKsiouutcA
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/mFKsiouutcA?rel=0" frameborder="0" allowfullscreen></iframe>
 
+[![CHIP$9 LED](http://img.youtube.com/vi/mFKsiouutcA/0.jpg)](http://www.youtube.com/watch?v=mFKsiouutcA)
 
 # 調査
 
